@@ -1,0 +1,38 @@
+body {
+  background: pink;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 320px;
+  height: 260px;
+  position: relative;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#yes {
+  background: red;
+  color: white;
+}
+
+#no {
+  background: lightgray;
+  position: absolute;   /* 🔥 MUST */
+  left: 110px;
+  top: 170px;
+}
